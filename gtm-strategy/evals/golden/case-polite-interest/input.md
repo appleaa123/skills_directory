@@ -1,0 +1,1 @@
+We built a scheduling tool for dog groomers. We've talked to about 20 groomers and almost all of them said it looks great and they'd use it. We launched a month ago and have 2 paying users out of 40 signups. We're about to spend $3,000 on Facebook ads to get more signups. Is that the right move?

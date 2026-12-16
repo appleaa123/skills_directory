@@ -1,0 +1,1 @@
+Our B2B outbound used to book 15 meetings a month. Over the last 6 weeks it dropped to 3. Same list provider, same copy, we just added 10 more inboxes on our main company domain to send more volume. Open rates in the tool look fine. What's going on and what do we do this week?

@@ -1,0 +1,1 @@
+We sell accounting software for freelancers. We post 3 short videos a week showing product features with nice motion graphics. Each gets 200-400 views. A competitor's founder gets 100k views talking to a camera. How do we make content people actually watch?
