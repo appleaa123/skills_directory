@@ -92,4 +92,4 @@ triples within two months and her price goes from $1,500 to $4,000 a month.
 
 ## Related plays
 `irresistible-offer`, `pricing-power`, `buyer-demand-map`, `bottom-up-market-expansion`,
-`account-research`, `offer-design/plays/market-selection`
+`account-research`, `deep-dives/offer/market-selection.md`

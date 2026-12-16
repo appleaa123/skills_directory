@@ -95,5 +95,5 @@ consults rose from 1 in 5 to 2 in 5 and the chain gym stopped coming up.
 
 ## Related plays
 `hungry-market-selection`, `pricing-power`, `offer-enhancers`, `guarantees-and-risk-reversal`,
-`cold-message-system`, `offer-design/plays/perceived-value`, `offer-design/plays/build-the-offer`,
-`offer-design/plays/naming-offers`
+`cold-message-system`, `deep-dives/offer/perceived-value.md`, `deep-dives/offer/build-the-offer.md`,
+`deep-dives/offer/naming-offers.md`

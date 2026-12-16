@@ -89,4 +89,4 @@ Friday. The call takes 20 minutes.
 
 ## Related plays
 `buyer-demand-map`, `debug-demand`, `commitment-and-advancement`, `customer-conversations`,
-`offer-design/plays/guarantees`
+`deep-dives/offer/guarantees.md`

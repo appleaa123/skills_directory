@@ -15,6 +15,9 @@ customers. It removes neediness and keeps you in control of the conversation.
 **Attention arc** — catch · hold · immerse · pay off · pass on: the five stages a viewer goes
 through in content they finish and share.
 
+**Attraction offer** — a free or discounted first offer that turns strangers into customers
+and converts acquisition spend back into cash quickly.
+
 **Bad data** — compliments, fluff and unexamined feature requests. They feel like validation
 but carry no evidence.
 
@@ -35,6 +38,8 @@ margins fall to survival level.
 
 **Contacts per interested lead** — how many people must be contacted to produce one positive
 reply; the single number that measures the whole outbound machine.
+
+**Continuity offer** — an offer that keeps a customer paying on a recurring basis.
 
 **Credibility shortcut** — a credential visible in the first seconds (uniform, title,
 setting) that viewers accept without checking.
@@ -60,11 +65,17 @@ your plan for doing it (you design it).
 **Diagnosis order** — for outbound: deliverability → list → offer → copy, always checked from
 the top.
 
+**Downsell offer** — a changed price, scope or payment structure that turns a "no" into a
+"yes".
+
 **Engaged lead** — a contact who took a defined action that signals interest (reply, opt-in,
 booking). The real output of acquisition work.
 
 **Enrichment waterfall** — contact-finding providers chained cheapest first, each running only
 on rows the previous one missed.
+
+**Exit criteria** — the buyer action that must happen before a deal moves to the next
+pipeline stage; keeps the pipeline and forecast honest.
 
 **Expansion gate** — a new segment or product step must keep the win story intact and
 pre-sell to five buyers before you build it.
@@ -101,6 +112,9 @@ sincere compliment, ask a question that moves toward your topic.
 **Market–offer–persuasion order** — market strength outranks offer strength, which outranks
 sales skill.
 
+**Mutual action plan** — a dated, shared list of the steps both sides take from evaluation to
+signature and kickoff.
+
 **Obstacle list** — every reason the buyer could fail, sorted into four buckets: not worth
 it, won't work for me, too hard, too slow.
 
@@ -134,8 +148,14 @@ project done better than the alternatives.
 
 **Strong yes** — a buyer who buys fast, then keeps using, renewing, expanding and referring.
 
+**Term trade** — giving a concession only in exchange for something of value (longer
+contract, earlier payment, a reference) instead of discounting.
+
 **Three learning goals** — the three most important open questions per stakeholder type,
 agreed by the team before a batch of conversations.
+
+**Upsell offer** — a further offer made right after a purchase, solving the next problem the
+customer now has.
 
 **Variation (spintax)** — swappable synonyms throughout an email so no two sends are
 identical.
@@ -143,8 +163,8 @@ identical.
 **Warm-up and ramp** — two to three weeks building inbox reputation, then a slow per-inbox
 increase in cold sends.
 
-**Win-replication loop** — repeat a documented win story through find → convert → deliver,
-fixing the bottleneck stage first.
-
 **Win story** — the six-field account of one strong-yes customer (buyer, project, trigger,
 options, limitation, offer plus outcome), used as the main sales asset.
+
+**Win-replication loop** — repeat a documented win story through find → convert → deliver,
+fixing the bottleneck stage first.

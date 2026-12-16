@@ -91,4 +91,4 @@ interested leads rose from 38 to 61.
 
 ## Related plays
 `sending-infrastructure`, `cold-message-system`, `list-and-data`, `speed-to-lead`,
-`debug-demand`, `customer-acquisition/plays/scale-a-channel`
+`debug-demand`, `deep-dives/acquisition/scale-a-channel.md`

@@ -97,4 +97,4 @@ The biggest risks here come from inside your own head, not from the market:
 
 ## Related plays
 `win-replication-loop`, `demand-hypothesis`, `hungry-market-selection`, `growth-roadmap`,
-`offer-design/plays/market-selection`
+`deep-dives/offer/market-selection.md`

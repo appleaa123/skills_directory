@@ -84,5 +84,5 @@ job from roughly $2,600 to $900. The CTA: "We fly 12 roofs a week; pick a slot."
 - Headline/packaging tests: run at least two variants before scaling spend.
 
 ## Related plays
-`irresistible-offer`, `paid-ads-basics`, `content-engine`, `customer-acquisition/plays/lead-magnets`,
-`customer-acquisition/plays/define-your-lead`, `offer-design/plays/scarcity-and-urgency`
+`irresistible-offer`, `paid-ads-basics`, `content-engine`, `deep-dives/acquisition/lead-magnets.md`,
+`deep-dives/acquisition/define-your-lead.md`, `deep-dives/offer/scarcity-and-urgency.md`

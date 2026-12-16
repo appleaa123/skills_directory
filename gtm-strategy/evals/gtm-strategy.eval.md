@@ -13,7 +13,8 @@ frontmatter is valid and names no source; the description is a clean capability 
 statement; SKILL.md has its required sections; every play is referenced and present with no
 orphans; every play follows the `When to use it / The method / Steps / … / Related plays`
 template; the supporting files are populated (not stubs); all internal and cross-skill play
-links resolve; and the three copyright regression gates stay clean — zero source identifiers,
+links resolve (including the bundled `deep-dives/`); every deep-dive is linked from the
+skill; and the three copyright regression gates stay clean — zero source identifiers,
 zero coined labels, zero book-structure markers anywhere in the skill.
 
 **`llm-judge` criteria** (quality of a produced answer to a golden case): whether the answer
@@ -54,6 +55,7 @@ ordered, do-this-week actions.
     {"id": "play-template", "text": "Every play follows the section template (When to use it / The method / Steps / Related plays)", "type": "command", "cmd": "python3 scripts/check_skill.py play-template"},
     {"id": "supporting-files", "text": "glossary.md, patterns.md, cheatsheet.md are present, populated, and above the stub floor", "type": "command", "cmd": "python3 scripts/check_skill.py supporting-files"},
     {"id": "links-resolve", "text": "All play links resolve — explicit paths, cross-skill references, and bare backticked slugs", "type": "command", "cmd": "python3 scripts/check_skill.py links-resolve"},
+    {"id": "deep-dives-linked", "text": "Every bundled deep-dive is linked from SKILL.md, a play or a workflow (no orphans)", "type": "command", "cmd": "python3 scripts/check_skill.py deep-dives-linked"},
     {"id": "no-source-identifiers", "text": "No source identifiers (authors, brands, titles, named clients) anywhere in the skill", "type": "command", "cmd": "python3 scripts/check_skill.py no-source-identifiers"},
     {"id": "no-coined-labels", "text": "No distinctive coined labels anywhere in the skill", "type": "command", "cmd": "python3 scripts/check_skill.py no-coined-labels"},
     {"id": "no-book-structure", "text": "No book-structure markers (Chapter N, Section N, 'the author', etc.) anywhere in the skill", "type": "command", "cmd": "python3 scripts/check_skill.py no-book-structure"},

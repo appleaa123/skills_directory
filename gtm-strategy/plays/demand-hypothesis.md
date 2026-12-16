@@ -92,4 +92,4 @@ customer count grew sixfold in one quarter and the roadmap shrank to one clear l
 
 ## Related plays
 `buyer-demand-map`, `demand-led-sales-call`, `debug-demand`, `discovery-process`,
-`offer-design/plays/differentiated-offer`
+`deep-dives/offer/differentiated-offer.md`

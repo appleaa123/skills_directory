@@ -94,4 +94,4 @@ regular customer being proven wrong.
 
 ## Related plays
 `content-engine`, `paid-ads-basics`, `lead-engagement`, `cold-message-system`,
-`customer-acquisition/plays/content`
+`deep-dives/acquisition/content.md`
