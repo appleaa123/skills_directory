@@ -1,0 +1,1 @@
+I run a 4-person web design agency for dentists. We charge $4,500 per site, about the same as everyone else, and on calls dentists keep asking why we cost more than a freelancer they found. We close maybe 1 in 8 calls. What should we change first?
