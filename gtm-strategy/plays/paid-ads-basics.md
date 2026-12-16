@@ -91,4 +91,4 @@ brought month-one profit above the £150 acquisition cost.
 
 ## Related plays
 `lead-engagement`, `attention-storytelling`, `growth-roadmap`, `pricing-power`,
-`customer-acquisition/plays/paid-ads`, `offer-design/plays/perceived-value`
+`deep-dives/acquisition/paid-ads.md`, `deep-dives/offer/perceived-value.md`

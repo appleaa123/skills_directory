@@ -87,4 +87,4 @@ client claimed the guarantee in the first two quarters.
 
 ## Related plays
 `irresistible-offer`, `offer-enhancers`, `pricing-power`, `cold-message-system`,
-`demand-led-sales-call`, `offer-design/plays/guarantees`
+`demand-led-sales-call`, `deep-dives/offer/guarantees.md`

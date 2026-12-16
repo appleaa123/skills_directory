@@ -95,4 +95,4 @@ objection disappeared, and prospects began quoting the complexity back as their 
 
 ## Related plays
 `demand-led-sales-call`, `demand-hypothesis`, `buyer-demand-map`, `win-replication-loop`,
-`offer-design/plays/guarantees`
+`deep-dives/offer/guarantees.md`

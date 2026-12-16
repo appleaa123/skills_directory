@@ -87,5 +87,5 @@ whitening consult with each membership, with tiered payouts of £15/£30/£60 pe
 
 ## Related plays
 `growth-roadmap`, `lead-engagement`, `guarantees-and-risk-reversal`, `win-replication-loop`,
-`customer-acquisition/plays/referrals`, `customer-acquisition/plays/hiring-for-outreach`,
-`customer-acquisition/plays/agencies`, `customer-acquisition/plays/affiliates`
+`deep-dives/acquisition/referrals.md`, `deep-dives/acquisition/hiring-for-outreach.md`,
+`deep-dives/acquisition/agencies.md`, `deep-dives/acquisition/affiliates.md`

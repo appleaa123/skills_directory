@@ -94,4 +94,4 @@ isolated sending pool with no name merge field.
 
 ## Related plays
 `account-research`, `sending-infrastructure`, `ai-in-gtm`, `campaign-operations`,
-`customer-acquisition/plays/cold-outreach`
+`deep-dives/acquisition/cold-outreach.md`

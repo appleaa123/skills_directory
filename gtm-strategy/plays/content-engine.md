@@ -89,4 +89,4 @@ watched several clips before calling.
 
 ## Related plays
 `attention-storytelling`, `lead-engagement`, `warm-outreach-launch`, `growth-roadmap`,
-`customer-acquisition/plays/content`
+`deep-dives/acquisition/content.md`

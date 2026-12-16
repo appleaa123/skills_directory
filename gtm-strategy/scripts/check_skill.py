@@ -229,9 +229,27 @@ def check_links_resolve() -> None:
                         broken.append(f"{md.name} -> {ref}")
                 elif ref not in play_slugs:
                     broken.append(f"{md.name} -> `{ref}` (no such play)")
+    # bundled deep-dive references like `deep-dives/offer/guarantees.md`
+    for md in md_files():
+        for ref in re.findall(r"deep-dives/[a-z0-9-]+/[a-z0-9-]+\.md", md.read_text(encoding="utf-8")):
+            if not (ROOT / ref).exists():
+                broken.append(f"{md.relative_to(ROOT)} -> {ref}")
     if broken:
         fail("broken internal links -> " + "; ".join(sorted(set(broken))))
-    ok("all play links (paths, cross-skill, and bare slugs) resolve")
+    ok("all play links (paths, cross-skill, bare slugs, and deep-dives) resolve")
+
+
+def check_deep_dives_linked() -> None:
+    dives = sorted((ROOT / "deep-dives").glob("*/*.md"))
+    if not dives:
+        ok("no bundled deep-dives")
+    corpus = "\n".join(
+        p.read_text(encoding="utf-8") for p in md_files() if "deep-dives" not in p.parts
+    )
+    orphans = [str(d.relative_to(ROOT)) for d in dives if str(d.relative_to(ROOT)) not in corpus]
+    if orphans:
+        fail(f"deep-dives never linked from SKILL.md, plays or workflows: {orphans}")
+    ok(f"{len(dives)} deep-dives bundled, all linked from the skill")
 
 
 def _scan(rx: re.Pattern, label: str) -> None:
@@ -266,6 +284,7 @@ CHECKS = {
     "play-template": check_play_template,
     "supporting-files": check_supporting_files,
     "links-resolve": check_links_resolve,
+    "deep-dives-linked": check_deep_dives_linked,
     "no-source-identifiers": check_no_source_identifiers,
     "no-coined-labels": check_no_coined_labels,
     "no-book-structure": check_no_book_structure,

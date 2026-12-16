@@ -93,4 +93,4 @@ other practices fill those hours?" — 38 words, offer-ask CTA, no link.
 
 ## Related plays
 `campaign-operations`, `account-research`, `ai-in-gtm`, `irresistible-offer`,
-`offer-design/plays/guarantees`, `customer-acquisition/plays/lead-magnets`
+`deep-dives/offer/guarantees.md`, `deep-dives/acquisition/lead-magnets.md`

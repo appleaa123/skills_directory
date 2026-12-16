@@ -87,5 +87,5 @@ and reviews improved because clients valued what they had paid for.
 
 ## Related plays
 `irresistible-offer`, `hungry-market-selection`, `offer-enhancers`, `guarantees-and-risk-reversal`,
-`demand-led-sales-call`, `offer-design/plays/premium-pricing`,
-`offer-design/plays/escape-price-competition`, `offer-design/plays/differentiated-offer`
+`demand-led-sales-call`, `deep-dives/offer/premium-pricing.md`,
+`deep-dives/offer/escape-price-competition.md`, `deep-dives/offer/differentiated-offer.md`

@@ -90,4 +90,4 @@ trainer roles lifted fit to 7 in 10 and roughly doubled new strong-yes customers
 
 ## Related plays
 `debug-demand`, `bottom-up-market-expansion`, `growth-roadmap`, `outbound-build-order`,
-`customer-acquisition/plays/scale-a-channel`
+`deep-dives/acquisition/scale-a-channel.md`

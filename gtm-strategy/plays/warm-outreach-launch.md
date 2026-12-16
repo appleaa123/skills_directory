@@ -79,4 +79,4 @@ Within three weeks she had 7 free clients, 4 referrals, and her next five paid 7
 
 ## Related plays
 `lead-engagement`, `content-engine`, `growth-roadmap`, `customer-conversations`,
-`customer-acquisition/plays/warm-outreach`, `offer-design/plays/perceived-value`
+`deep-dives/acquisition/warm-outreach.md`, `deep-dives/offer/perceived-value.md`

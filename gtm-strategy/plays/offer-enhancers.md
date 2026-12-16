@@ -93,5 +93,5 @@ volume roughly doubled and the average case value rose because nobody was discou
 
 ## Related plays
 `irresistible-offer`, `pricing-power`, `guarantees-and-risk-reversal`, `lead-multipliers`,
-`demand-led-sales-call`, `offer-design/plays/scarcity-and-urgency`,
-`offer-design/plays/bonus-stacking`, `offer-design/plays/naming-offers`
+`demand-led-sales-call`, `deep-dives/offer/scarcity-and-urgency.md`,
+`deep-dives/offer/bonus-stacking.md`, `deep-dives/offer/naming-offers.md`

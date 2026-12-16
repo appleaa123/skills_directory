@@ -89,5 +89,5 @@ their first outreach assistant.
 
 ## Related plays
 `warm-outreach-launch`, `content-engine`, `paid-ads-basics`, `lead-multipliers`,
-`outbound-build-order`, `customer-acquisition/plays/growth-stages`,
-`customer-acquisition/plays/scale-a-channel`, `customer-acquisition/plays/daily-advertising-plan`
+`outbound-build-order`, `deep-dives/acquisition/growth-stages.md`,
+`deep-dives/acquisition/scale-a-channel.md`, `deep-dives/acquisition/daily-advertising-plan.md`

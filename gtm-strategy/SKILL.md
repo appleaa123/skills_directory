@@ -163,13 +163,20 @@ End-to-end sequences that chain plays across stages:
 - `glossary.md` — working definitions of every term used here
 - `patterns.md` — the core methods and anti-patterns as compact, reusable plays
 - `cheatsheet.md` — decision rules, thresholds, and diagnostic tells on one page
+- `deep-dives/offer/` — 10 detailed offer plays (market selection, perceived value, building
+  the offer, premium pricing, escaping price competition, differentiation, bonuses, scarcity
+  and urgency, guarantees, naming). Open one when a play's Related plays links to it.
+- `deep-dives/acquisition/` — 13 detailed lead-generation plays (defining the lead, lead
+  magnets, warm and cold outreach, content, paid ads, scaling a channel, referrals,
+  employees, agencies, affiliates, growth stages, a daily advertising plan)
 
 ## Scope
 
 A general operating playbook for early- and growth-stage go-to-market: discovery, demand
-validation, offers, lead generation, content, outbound systems and conversion. For deeper
-offer construction see `offer-design`; for deeper channel playbooks see
-`customer-acquisition`; for sequencing upsells and continuity see `offer-monetization`; for
-founder-led sales narrative, objections and first sales hires see `startup-gtm-skill`.
+validation, offers, lead generation, content, outbound systems and conversion. Deeper offer
+and channel material ships inside this folder under `deep-dives/`, so the skill is complete
+on its own. If they are installed, the related skills `offer-monetization` (sequencing
+upsells and continuity) and `startup-gtm-skill` (founder-led sales narrative, objections and
+first sales hires) go further; if not, continue without them.
 Numeric guidance is a starting heuristic — validate against your own data. Cold outreach
 must follow the anti-spam and privacy law where you and your recipients are.
