@@ -231,25 +231,33 @@ def check_links_resolve() -> None:
                     broken.append(f"{md.name} -> `{ref}` (no such play)")
     # bundled deep-dive references like `deep-dives/offer/guarantees.md`
     for md in md_files():
-        for ref in re.findall(r"deep-dives/[a-z0-9-]+/[a-z0-9-]+\.md", md.read_text(encoding="utf-8")):
+        for ref in re.findall(r"(?:deep-dives/[a-z0-9-]+|templates)/[a-z0-9-]+\.md", md.read_text(encoding="utf-8")):
             if not (ROOT / ref).exists():
                 broken.append(f"{md.relative_to(ROOT)} -> {ref}")
     if broken:
         fail("broken internal links -> " + "; ".join(sorted(set(broken))))
-    ok("all play links (paths, cross-skill, bare slugs, and deep-dives) resolve")
+    ok("all play links (paths, cross-skill, bare slugs, deep-dives, templates) resolve")
 
 
 def check_deep_dives_linked() -> None:
-    dives = sorted((ROOT / "deep-dives").glob("*/*.md"))
+    """Every bundled deep-dive must be reachable from SKILL.md, a play, a
+    workflow or a template — directly or through other deep-dives."""
+    dives = {str(d.relative_to(ROOT)) for d in (ROOT / "deep-dives").glob("*/*.md")}
     if not dives:
         ok("no bundled deep-dives")
-    corpus = "\n".join(
-        p.read_text(encoding="utf-8") for p in md_files() if "deep-dives" not in p.parts
-    )
-    orphans = [str(d.relative_to(ROOT)) for d in dives if str(d.relative_to(ROOT)) not in corpus]
+    link = re.compile(r"deep-dives/[a-z0-9-]+/[a-z0-9-]+\.md")
+    seen = set()
+    frontier = [p for p in md_files() if "deep-dives" not in p.parts]
+    while frontier:
+        text = frontier.pop().read_text(encoding="utf-8")
+        for ref in link.findall(text):
+            if ref in dives and ref not in seen:
+                seen.add(ref)
+                frontier.append(ROOT / ref)
+    orphans = sorted(dives - seen)
     if orphans:
-        fail(f"deep-dives never linked from SKILL.md, plays or workflows: {orphans}")
-    ok(f"{len(dives)} deep-dives bundled, all linked from the skill")
+        fail(f"deep-dives not reachable from the skill: {orphans}")
+    ok(f"{len(dives)} deep-dives bundled, all reachable from the skill")
 
 
 def _scan(rx: re.Pattern, label: str) -> None:

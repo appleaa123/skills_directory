@@ -1,6 +1,6 @@
 ---
 name: gtm-strategy
-description: "End-to-end go-to-market playbook from first customer conversation to a scaled acquisition engine. Use when you're validating a new product or market, can't tell if demand is real, need an offer people buy without haggling, want a reliable flow of leads, are setting up cold outbound (data, sending infrastructure, messaging, campaign ops), need attention-grabbing content, or growth has stalled and you don't know which stage is broken. Diagnoses the GTM stage first, then routes to discovery, demand validation, offer design, lead generation, content, outbound engineering, or conversion plays."
+description: "End-to-end go-to-market playbook from first customer conversation to a scaled acquisition engine. Use when you're validating a new product or market, can't tell if demand is real, need an offer people buy without haggling, want a reliable flow of leads, are setting up cold outbound (data, sending infrastructure, messaging, campaign ops), need attention-grabbing content, keep losing deals to objections or negotiation, are hiring the first salesperson, need customers to pay back acquisition cost faster (upsells, downsells, subscriptions), or growth has stalled and you don't know which stage is broken. Diagnoses the GTM stage first, then routes to discovery, demand validation, offer design, lead generation, content, outbound engineering, closing, or monetization plays."
 ---
 
 <!-- argument-hint: a GTM situation, or a stage like discovery / demand / offer / leads / content / outbound / speed-to-lead -->
@@ -79,6 +79,19 @@ before the call, then turn every win into a story that finds the next buyer with
 project. → `plays/speed-to-lead.md`, `plays/win-replication-loop.md`,
 `plays/bottom-up-market-expansion.md`, `plays/gtm-engineer-90-day.md`
 
+**9. Close on terms, not discounts, then hand selling off (Convert & scale).** Treat
+objections as engagement and answer them head-on; most are prevented by better discovery.
+Negotiate by trading terms (length, payment timing, scope, references), keep the pipeline
+honest with stage exit criteria, and hire the first seller only once founder-led sales is
+repeatable. → `plays/objection-handling.md`, `plays/closing-and-pipeline.md`,
+`plays/first-sales-hire.md`
+
+**10. Make each customer fund the next (after the first sale).** Aim for a customer's first
+30 days of gross profit to cover the cost of acquiring and serving them — ideally two more.
+Sequence four offer roles: attract, upsell, downsell, continuity. Build one at a time.
+→ `deep-dives/monetization/fast-payback-model.md`, `deep-dives/monetization/four-offer-roles.md`,
+`deep-dives/monetization/assemble-your-model.md`
+
 ## Output standards
 
 Two standards apply across every stage, whatever play is running:
@@ -126,6 +139,12 @@ expand to the adjacent segment.
 | Meetings booked but no-shows / slow follow-up | `speed-to-lead` |
 | One segment works; how do we grow? | `win-replication-loop`, `bottom-up-market-expansion` |
 | Hiring or becoming a GTM engineer | `gtm-engineer-90-day`, `outbound-build-order` |
+| Same objections on every call | `objection-handling`, `discovery-process` |
+| Deals stuck in negotiation or a bloated pipeline | `closing-and-pipeline` |
+| Ready to hire the first salesperson | `first-sales-hire` |
+| Ads work but cash runs out before customers pay back | `deep-dives/monetization/fast-payback-model.md` |
+| Customers buy once and never again | `deep-dives/monetization/four-offer-roles.md`, `deep-dives/monetization/next-problem-upsell.md` |
+| Prospects say "I can't afford it" | `deep-dives/monetization/payment-plan.md`, `deep-dives/monetization/price-anchored-stepdown.md` |
 
 ## Topic index
 
@@ -149,6 +168,9 @@ expand to the adjacent segment.
 - segment slicing / note-taking → `discovery-process`
 - signals / triggers / ICP fit tiers → `account-research`
 - strong yes vs polite interest → `debug-demand`, `commitment-and-advancement`
+- objections / negotiation / pipeline stages → `objection-handling`, `closing-and-pipeline`
+- first sales hire / onboarding / ramp → `first-sales-hire`
+- upsell / downsell / subscription / payback → `deep-dives/monetization/four-offer-roles.md`
 
 ## Workflows
 
@@ -169,14 +191,17 @@ End-to-end sequences that chain plays across stages:
 - `deep-dives/acquisition/` — 13 detailed lead-generation plays (defining the lead, lead
   magnets, warm and cold outreach, content, paid ads, scaling a channel, referrals,
   employees, agencies, affiliates, growth stages, a daily advertising plan)
+- `deep-dives/monetization/` — 18 detailed plays on making customers pay back fast:
+  the payback model, the four offer roles, and specific attraction, upsell, downsell and
+  continuity structures. Start from `four-offer-roles.md` or `assemble-your-model.md`.
+- `templates/icp-document.md`, `templates/objection-playbook.md` — fill-in templates for
+  written deliverables; use them when the user asks for the document itself
 
 ## Scope
 
 A general operating playbook for early- and growth-stage go-to-market: discovery, demand
-validation, offers, lead generation, content, outbound systems and conversion. Deeper offer
-and channel material ships inside this folder under `deep-dives/`, so the skill is complete
-on its own. If they are installed, the related skills `offer-monetization` (sequencing
-upsells and continuity) and `startup-gtm-skill` (founder-led sales narrative, objections and
-first sales hires) go further; if not, continue without them.
+validation, offers, lead generation, content, outbound systems, closing, the first sales hire
+and post-sale monetization. All deeper material ships inside this folder (`deep-dives/`,
+`templates/`), so the skill is complete on its own and needs no other skill installed.
 Numeric guidance is a starting heuristic — validate against your own data. Cold outreach
 must follow the anti-spam and privacy law where you and your recipients are.
